@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+history.json
+history.csv
+demo/history_demo.json
+demo/history_demo.csv
+grafic_*.png
