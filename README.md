@@ -1,4 +1,4 @@
-# Parfum Tracker 🧴
+# Parfum Tracker
 
 Aplicatie Python care urmareste preturile la parfumuri in mai multe magazine online
 (Notino, Douglas, ...) si arata:
@@ -50,16 +50,6 @@ parfum-tracker/
 └── demo/                   pagini HTML salvate + lista demo
 ```
 
-## Ce din curs folosim (si doar atat)
-
-| Curs | Unde apare |
-|---|---|
-| 1 – Bazele | `if/elif/else`, `for`, `while`, `break`, `continue`, `range`, `input`, `print`, f-strings, conversii `int/float/str`, `type()`, operatii pe string-uri (`in`, `find`, `replace`, `lower`, slicing), liste, tupluri, dictionare (`keys/values/items`), list comprehension, `sorted` |
-| 3 – OOP | clase, `__init__`, `self`, metode, atribute statice, `__str__`, `__eq__`, `__lt__` (pentru `sorted`), mostenire, suprascriere, `super()` |
-| 4 – Module | pachetul `tracker/`, `import / from / as`, `__name__ == "__main__"`, `sys.argv`, `random.randrange`, `time.sleep`, `matplotlib` (`plot`, `legend`, `savefig`, `show`), fisiere cu `open`, `readlines`, `writelines`, `with`, `strip` |
-| 5 – Web scraping | `requests.get`, `status_code`, `.text`, `BeautifulSoup`, `soup.title.string`, `json.loads/dumps`, `csv.writer`, `writerow` |
-| NetAcad PE1 | functii, `return`, parametri impliciti, `try/except` (`ValueError`, `FileNotFoundError`) |
-
 ## Adaugarea unui parfum
 
 Optiunea **5** din meniu: scrii numele, apoi magazinul si link-ul paginii produsului.
@@ -70,13 +60,8 @@ magazinele, altfel comparatia nu e corecta.
 
 - Unele site-uri pot bloca cererile automate (cod 403). Aplicatia afiseaza eroarea
   si merge mai departe cu celelalte magazine. Pentru prezentare foloseste modul demo.
-- Facem o pauza de 1 secunda intre cereri, ca sa nu incarcam serverele.
+- Programul face o pauza de 1 secunda intre cereri, ca sa nu incarce serverele.
 
-## Echipa
+## Autor
 
-| Membru | Partea din proiect / prezentare |
-|---|---|
-| ... | scraper (`scraper.py`) |
-| ... | modele + salvare date (`models.py`, `storage.py`) |
-| ... | analiza + grafic (`analysis.py`, `charts.py`) |
-| ... | meniul + demo (`main.py`) |
+Tudor Lungu
