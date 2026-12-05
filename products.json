@@ -2,13 +2,29 @@
   {
     "name": "Dior Sauvage EDT 100ml",
     "links": {
-      "Notino": "https://www.notino.ro/dior/sauvage-eau-de-toilette-pentru-barbati-7178428/p-16405507/"
+      "Notino": "https://www.notino.ro/dior/sauvage-eau-de-toilette-pentru-barbati-7178428/p-16405507/",
+      "Douglas": "https://www.douglas.ro/ro/p/3001016002?variant=876971"
     }
   },
   {
-    "name": "Dior Sauvage EDP 100ml",
+    "name": "Rabanne 1 Million EDT 100ml",
     "links": {
-      "Douglas": "https://www.douglas.ro/ro/p/3001042193?variant=995602"
+      "Notino": "https://www.notino.ro/paco-rabanne/1-million-eau-de-toilette-pentru-barbati/p-65395/",
+      "Douglas": "https://www.douglas.ro/ro/p/3000027901?variant=379790"
+    }
+  },
+  {
+    "name": "Lancome La Vie Est Belle EDP 100ml",
+    "links": {
+      "Notino": "https://www.notino.ro/lancome/la-vie-est-belle-eau-de-parfum-pentru-femei/p-432200/",
+      "Douglas": "https://www.douglas.ro/ro/p/3000056790?variant=790924"
+    }
+  },
+  {
+    "name": "YSL Libre EDP 90ml",
+    "links": {
+      "Notino": "https://www.notino.ro/yves-saint-laurent/libre-libre-eau-de-parfum-pentru-femei/p-15968532/",
+      "Douglas": "https://www.douglas.ro/ro/p/5000005003?variant=289703"
     }
   }
 ]
